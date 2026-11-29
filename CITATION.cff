@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the article and this archived version."
 title: "Spatiotemporal deep learning for differential renal function estimation from dynamic renal scintigraphy (code)"
 version: 1.0.0
+date-released: 2026-11-28
 doi: 10.5281/zenodo.24615750
 identifiers:
   - type: doi

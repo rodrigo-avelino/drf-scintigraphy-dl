@@ -120,6 +120,14 @@ is off by default.
 
     python src/fase4_analise.py    # metrics, bootstrap intervals and tables -> data/fase4/fase4_tabelas.md
     python src/artigo_figuras.py   # Figs. 1 to 4 of the article -> artigo/figures/
+    python src/checagem_bolus.py       # bolus arrival time in each study -> data/checagens/
+    python src/checagem_furosemida.py  # adult studies with and without furosemide -> data/checagens/
+
+The last two scripts give the bolus arrival times reported in the Methods and the comparison of
+the adult studies with and without furosemide reported in the Results. `checagem_bolus.py`
+reads the DICOM files listed in `data/master.csv`; `checagem_furosemida.py` reads the
+predictions of the final round, `data/colab_renal_lk.npz` and the reference tables of the
+database.
 
 ## Tests
 
@@ -145,6 +153,8 @@ few download the pre-trained torchvision weights on the first run, and `--gpu` n
 | `src/fase4_fila.py` | queues of the final round: arms, seeds and comparison rules |
 | `src/fase4_analise.py` | metrics, bootstrap confidence intervals and tables |
 | `src/artigo_figuras.py` | figures of the article |
+| `src/checagem_bolus.py` | arrival of the tracer bolus, counted from the start of the acquisition |
+| `src/checagem_furosemida.py` | error in the adult studies with and without furosemide |
 | `src/gerar_notebook_fase3.py` | builds the Colab notebook from the library |
 | `src/fase3_testes.py` | tests of the library and of the queue rules |
 | `notebooks/fase4_colab.ipynb` | R(2+1)D-18 and its mosaic control on Colab |
@@ -166,6 +176,7 @@ few download the pre-trained torchvision weights on the first run, and `--gpu` n
 | lk, lk_cru | reference DRF (% left kidney); raw ROI-based estimate |
 | PDI crua, PDI recal | automatic ROI-based estimate (the baseline), raw and recalibrated |
 | híbridos (drshyb) | hybrid studies with known DRF, used for training only |
+| checagem | check: supplementary analysis reported in the text |
 
 ## Citation and license
 

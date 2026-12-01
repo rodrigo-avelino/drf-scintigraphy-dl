@@ -181,9 +181,10 @@ few download the pre-trained torchvision weights on the first run, and `--gpu` n
 ## Citation and license
 
 Please cite the article (reference to be added after publication) and the archived version of
-this code on Zenodo. The article cites version 1.1.0, which adds the two checks reported in the
-text to version 1.0.0 (https://doi.org/10.5281/zenodo.24615751); the DOI
-10.5281/zenodo.24615750 always resolves to the latest version. `CITATION.cff` has the
+this code on Zenodo. The article cites version 1.1.0 (https://doi.org/10.5281/zenodo.24732266),
+which adds the two checks reported in the text to version 1.0.0
+(https://doi.org/10.5281/zenodo.24615751); the DOI 10.5281/zenodo.24615750 always resolves to the
+latest version. `CITATION.cff` has the
 metadata. The code is released under the MIT License (see `LICENSE`). The license covers the
 code only; the data remain under the license agreement of the Database of Dynamic Renal
 Scintigraphy.

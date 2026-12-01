@@ -11,6 +11,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24615751
     description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.24732266
+    description: "Version 1.1.0, the version cited in the article"
 type: software
 license: MIT
 abstract: "Code to prepare the Database of Dynamic Renal Scintigraphy, train 2D and 3D convolutional neural networks that estimate the differential renal function from the raw posterior projection (summed image, temporal mosaic and sequence of frames), and reproduce the analyses and figures of the accompanying article."
